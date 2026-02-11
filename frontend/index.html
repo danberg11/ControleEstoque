@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <title>Controle de Estoque</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="container">
+  <h1>📦 Controle de Estoque</h1>
+
+  <form id="productForm">
+    <input type="text" id="name" placeholder="Nome do produto" required />
+    <input type="number" id="price" placeholder="Preço" required />
+    <input type="number" id="quantity" placeholder="Quantidade" required />
+    <button type="submit">Salvar</button>
+  </form>
+
+  <h2>Produtos</h2>
+  <ul id="productList"></ul>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
